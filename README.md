@@ -6,8 +6,6 @@
 
 I'm a **computer engineering student and freelance web developer**. I build web applications with React and Node.js, from tools for reporting local issues to dashboards that help teams spot delays in steel plants.
 
-[LinkedIn](https://www.linkedin.com/in/tahansari6254/) · [Email](mailto:tahansari6254@gmail.com)
-
 ## What I'm working on
 
 Alongside my final-year AI/ML project, I'm exploring how blockchain and IoT can help track donations through **TrustChain Setu**. I'm also experimenting with AI-assisted development and looking for ways to keep the code I write easy to read and maintain.
