@@ -4,11 +4,11 @@
 
 # Hi, I'm Taha Ansari 👋
 
-I'm a **computer engineering student and freelance web developer**. I build web applications with React and Node.js, from tools for reporting local issues to dashboards that help teams spot delays in steel plants.
+I'm a **third-year computer engineering student and freelance web developer**. I build web applications with React and Node.js, from tools for reporting local issues to dashboards that help teams spot delays in steel plants.
 
 ## What I'm working on
 
-Alongside my final-year AI/ML project, I'm exploring how blockchain and IoT can help track donations through **TrustChain Setu**. I'm also experimenting with AI-assisted development and looking for ways to keep the code I write easy to read and maintain.
+I'm working on an AI/ML project and exploring how blockchain and IoT can help track donations through **TrustChain Setu**. I'm also experimenting with AI-assisted development and looking for ways to keep the code I write easy to read and maintain.
 
 ## Selected projects
 
