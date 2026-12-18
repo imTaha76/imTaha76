@@ -2,33 +2,36 @@
   <img src="./banner%20(1)%20(1).png" alt="Taha Ansari" width="100%" />
 </p>
 
-# Hey, I'm Taha Ansari 👋
+# Hi, I'm Taha Ansari 👋
 
-I'm a computer engineering student and freelance web developer. I build web apps with React and Node.js, experiment with distributed systems in Python, and occasionally get distracted by the animations on LeetCode.
+I'm a **computer engineering student and freelance web developer**. I build web applications with React and Node.js, from tools for reporting local issues to dashboards that help teams spot delays in steel plants.
 
-[LinkedIn](https://www.linkedin.com/in/tahansari6254/) · [Email](mailto:tahansari6254@gmail.com) · [LeetCode solutions](https://github.com/imTaha76/Leetcode-solutions) · [NeetCode 150](https://github.com/imTaha76/neetcode-150)
+[LinkedIn](https://www.linkedin.com/in/tahansari6254/) · [Email](mailto:tahansari6254@gmail.com)
 
-## ❄️ Snowfall
+## What I'm working on
 
-I opened LeetCode to solve a problem and ended up wondering what would happen if the snow on the page could land on my other windows.
+Alongside my final-year AI/ML project, I'm exploring how blockchain and IoT can help track donations through **TrustChain Setu**. I'm also experimenting with AI-assisted development and looking for ways to keep the code I write easy to read and maintain.
 
-[**Snowfall**](https://github.com/imTaha76/Snowfall) is a Windows overlay I built with C# and WPF. Snow collects on window frames and the taskbar. Shake a window to scatter it, or minimize one to start a tiny avalanche.
+## Selected projects
 
-[![Snowfall demo on a staged desktop showing cursor interaction, shaking a window and minimizing it](https://raw.githubusercontent.com/imTaha76/Snowfall/main/assets/demo.gif)](https://github.com/imTaha76/Snowfall)
+### SudharManch
+Residents can report a local issue, mark its location on a map, and follow its progress. A role-based dashboard lets administrators manage reports. I built this prototype for the Smart India Hackathon using React, Node.js, and REST APIs.
 
-[Download for Windows](https://github.com/imTaha76/Snowfall/releases/latest) · [Explore the code](https://github.com/imTaha76/Snowfall)
+### Tarang
+A Smart India Hackathon prototype for steel plant operations. It combines delay predictions with real-time production data so teams can see where work might fall behind.
 
-## Other things I've built
+### Telegram escrow bot
+A Node.js bot that lets buyers and sellers review a deal in Telegram and accept or reject its terms. Administrators manage transactions through a separate panel.
 
-- **[Adaptive checkpointing](https://github.com/imTaha76/adaptive-checkpointing-online-learning)** · How often should a distributed system save its state when network conditions change? I built a Python simulation to explore that question using online learning and multiprocessing.
-- **SudharManch** · A Smart India Hackathon prototype where residents can pin local problems on a map and track their reports. Administrators manage issues through a role-based dashboard.
-- **Tarang** · A second Smart India Hackathon prototype that predicts delays and shows steel plant operations in real time.
-- **Telegram escrow bot** · A Node.js bot that lets both parties review a deal and accept or reject it, with a separate panel for administrators.
+### [Adaptive checkpointing](https://github.com/imTaha76/adaptive-checkpointing-online-learning)
+How often should a distributed system save its state when network conditions change? I built a Python simulation using multiprocessing and TCP to explore how an online learning algorithm can adjust that schedule.
 
-## What I'm exploring
+## Languages and tools
 
-Alongside my final-year AI/ML project, I'm working on **TrustChain Setu**, a donation-tracking system that combines blockchain and IoT. I also practice algorithms in Java.
+![JavaScript, TypeScript, React, Node.js, HTML, CSS, Python, Java, MongoDB, Firebase, AWS, Git and Netlify](https://skillicons.dev/icons?i=js,ts,react,nodejs,html,css,py,java,mongodb,firebase,aws,git,netlify&perline=7)
 
-## Tools I use
+I practice data structures and algorithms in Java. You can browse my [LeetCode solutions](https://github.com/imTaha76/Leetcode-solutions) and [NeetCode 150 submissions](https://github.com/imTaha76/neetcode-150).
 
-![JavaScript, TypeScript, React, Node.js, C#, Python, Java, MongoDB, Firebase, AWS and Git](https://skillicons.dev/icons?i=js,ts,react,nodejs,cs,py,java,mongodb,firebase,aws,git&perline=11)
+## GitHub activity
+
+![GitHub statistics for imTaha76](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imTaha76&theme=github_dark)
